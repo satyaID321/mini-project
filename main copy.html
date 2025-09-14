@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <h1>Student Registration System</h1>
+    <span
+      >This is a students registration page. Please fill all the details
+      carefully & It's mandatory to have all the details for Registration.</span
+    >
+
+    <div class="container">
+      <div class="row">
+        <div class="col">
+          <label for="">Student Name:</label>
+          <input type="text" placeholder="Full name" id="studentNameInput" />
+        </div>
+        <div class="col">
+          <label for="">Student ID:</label>
+          <input type="number" placeholder="Student Id" id="studentIdInput" />
+        </div>
+        <div class="col">
+          <label for="">Email:</label>
+          <input type="email" placeholder="Email" id="emailInput" />
+        </div>
+        <div class="col">
+          <label for="">Contact:</label>
+          <input
+            type="number"
+            placeholder="contact number"
+            id="contactNumberInput"
+          />
+        </div>
+        <button type="submit" id="btnSubmit">Submit</button>
+      </div>
+      <div class="row">
+        <div class="col">
+          <table id="contentTable">
+            <thead>
+              <tr>
+                <th>Student Name</th>
+                <th>ID</th>
+                <th>Email</th>
+                <th>Contact</th>
+                <th>Edit</th>
+                <th>Delete</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

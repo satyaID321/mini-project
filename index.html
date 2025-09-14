@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Students Registration System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <h1>Student Registration System</h1>
+        <p>
+          This is a students registration page. Please fill all the details carefully & It's mandatory to have all the details
+          for Registration.
+        </p>
+      </nav>
+    </header>
+
+    <main class="main">
+        <form action="">
+          <div>
+            <label for="student-name">Student Name:</label><br />
+            <input type="text" id="student-name" placeholder="full Name" />
+          </div>
+          <div>
+            <label for="student-id">Student ID:</label><br />
+            <input type="text" id="student-id" placeholder="ID" />
+          </div>
+          <div>
+            <label for="email-id">Email:</label><br />
+            <input type="email" id="email" placeholder="Email" />
+          </div>
+          <div>
+            <label for="contact">Contact:</label><br />
+            <input type="number" id="contact" placeholder="Mobile" />
+          </div>
+          <button type="submit" class="submit">Submit</button>
+        </form>
+    </main>
+
+    <main class="main2">
+      <div class="data-section">
+        <div>student name 
+          <div id="studentNameFeild"></div>
+        </div>
+        <div>ID
+          <div id="studentIDFeild"></div>
+        </div>
+        <div>Email
+          <div id="studentEmailFeild"></div>
+        </div>
+        <div>Contact
+          <div id="studentContactFeild"></div>
+        </div>
+      </div>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
